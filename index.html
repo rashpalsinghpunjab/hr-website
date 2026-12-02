@@ -387,6 +387,34 @@
       cursor: pointer;
     }
 
+    .mobile-nav-drawer {
+      display: none;
+    }
+
+    .btn-nav-about {
+      background: #0f172a;
+      color: #cbd5e1;
+      border: 1px solid #334155;
+      padding: 7px 13px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .btn-nav-about:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.08);
+      border-color: #64748b;
+      transform: translateY(-1px);
+    }
+
     /* ============================================================
        TAB 1: CORPORATE GATEWAY VIEW
     ============================================================ */
@@ -1117,6 +1145,7 @@
     ============================================================ */
     @media (max-width: 980px) {
       .division-nav-pills { display: none; }
+      .btn-nav-about { display: none; }
       .mobile-menu-btn { display: block; }
       
       .mobile-nav-drawer {
@@ -1217,9 +1246,6 @@
         <button class="div-tab-btn active" id="btn-tab-gateway" onclick="openTab('gateway')">
           🏢 Corporate Home
         </button>
-        <button class="div-tab-btn" id="btn-tab-about" onclick="scrollToAbout()">
-          ℹ️ About Us
-        </button>
         <button class="div-tab-btn" id="btn-tab-agro" onclick="openTab('agro')">
           🌾 HR Agro (Rice Export)
         </button>
@@ -1230,6 +1256,9 @@
 
       <!-- Quick Action CTAs -->
       <div class="nav-actions">
+        <button class="btn-nav-about" id="btn-tab-about" onclick="scrollToAbout()">
+          ℹ️ About Us
+        </button>
         <a href="https://wa.me/916006934322?text=Hi%20HR%20Enterprises,%20I%20would%20like%20to%20request%20an%20RFQ" target="_blank" class="btn-nav-wa" title="Instant WhatsApp RFQ">
           💬 WhatsApp
         </a>
@@ -1246,14 +1275,14 @@
       <button class="div-tab-btn active" id="btn-m-tab-gateway" onclick="openTab('gateway'); toggleMobileMenu();">
         🏢 Corporate Home
       </button>
-      <button class="div-tab-btn" id="btn-m-tab-about" onclick="scrollToAbout(); toggleMobileMenu();">
-        ℹ️ About Us
-      </button>
       <button class="div-tab-btn" id="btn-m-tab-agro" onclick="openTab('agro'); toggleMobileMenu();">
         🌾 HR Agro (Rice Export)
       </button>
       <button class="div-tab-btn" id="btn-m-tab-gse" onclick="openTab('gse'); toggleMobileMenu();">
         ✈️ HR Aero &amp; GSE Engineering
+      </button>
+      <button class="div-tab-btn" id="btn-m-tab-about" onclick="scrollToAbout(); toggleMobileMenu();">
+        ℹ️ About Us
       </button>
     </div>
   </header>
@@ -2268,7 +2297,10 @@
   <script>
     // Smooth scroll to About Us section
     function scrollToAbout() {
-      openTab('gateway');
+      const gatewayEl = document.getElementById('view-gateway');
+      if (gatewayEl && gatewayEl.classList.contains('hidden')) {
+        openTab('gateway');
+      }
       setTimeout(function() {
         const el = document.getElementById('about-us');
         if (el) {
