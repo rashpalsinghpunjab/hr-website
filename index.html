@@ -298,6 +298,7 @@
     }
 
     .div-tab-btn {
+      text-decoration: none;
       border: none;
       padding: 7px 13px;
       border-radius: 7px;
@@ -392,6 +393,7 @@
     }
 
     .btn-nav-about {
+      text-decoration: none;
       background: #0f172a;
       color: #cbd5e1;
       border: 1px solid #334155;
@@ -589,6 +591,7 @@
     }
 
     .gw-enter-btn {
+      text-decoration: none;
       width: 100%;
       border: none;
       padding: 16px 24px;
@@ -1162,6 +1165,7 @@
       }
       .mobile-nav-drawer.open { display: flex; }
       .mobile-nav-drawer .div-tab-btn {
+      text-decoration: none;
         width: 100%;
         justify-content: center;
         padding: 12px;
@@ -1233,7 +1237,7 @@
     <div class="nav-container">
       
       <!-- Brand Logo & Identity -->
-      <a class="brand-block" onclick="openTab('gateway')">
+      <a class="brand-block" href="/">
         <div class="brand-logo-badge">HR</div>
         <div class="brand-text-wrap">
           <span class="brand-name">HR ENTERPRISES</span>
@@ -1241,30 +1245,30 @@
         </div>
       </a>
 
-      <!-- Desktop Division Selector Pills -->
-      <div class="division-nav-pills">
-        <button class="div-tab-btn active" id="btn-tab-gateway" onclick="openTab('gateway')">
+      <!-- Desktop Division Links -->
+      <nav class="division-nav-pills" aria-label="Main Divisions">
+        <a class="div-tab-btn active" id="btn-tab-gateway" href="/">
           🏢 Corporate Home
-        </button>
-        <button class="div-tab-btn" id="btn-tab-agro" onclick="openTab('agro')">
+        </a>
+        <a class="div-tab-btn" id="btn-tab-agro" href="agro.html">
           🌾 HR Agro (Rice Export)
-        </button>
-        <button class="div-tab-btn" id="btn-tab-gse" onclick="openTab('gse')">
+        </a>
+        <a class="div-tab-btn" id="btn-tab-gse" href="gse.html">
           ✈️ HR Aero &amp; GSE
-        </button>
-      </div>
+        </a>
+      </nav>
 
       <!-- Quick Action CTAs -->
       <div class="nav-actions">
         <button class="btn-nav-about" id="btn-tab-about" onclick="scrollToAbout()">
           ℹ️ About Us
         </button>
-        <a href="https://wa.me/916006934322?text=Hi%20HR%20Enterprises,%20I%20would%20like%20to%20request%20an%20RFQ" target="_blank" class="btn-nav-wa" title="Instant WhatsApp RFQ">
+        <a href="https://wa.me/916006934322?text=Hi%20HR%20Enterprises,%20I%20would%20like%20to%20request%20an%20RFQ" target="_blank" rel="noopener noreferrer" class="btn-nav-wa" title="Instant WhatsApp RFQ">
           💬 WhatsApp
         </a>
-        <button onclick="scrollToCurrentRFQ()" class="btn-nav-rfq">
+        <a href="agro.html#agro-rfq-section" class="btn-nav-rfq">
           📩 Inquire RFQ
-        </button>
+        </a>
         <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle menu">☰</button>
       </div>
 
@@ -1272,15 +1276,15 @@
 
     <!-- Mobile Drawer Navigation -->
     <div class="mobile-nav-drawer" id="mobile-drawer">
-      <button class="div-tab-btn active" id="btn-m-tab-gateway" onclick="openTab('gateway'); toggleMobileMenu();">
+      <a class="div-tab-btn active" id="btn-m-tab-gateway" href="/" onclick="toggleMobileMenu();">
         🏢 Corporate Home
-      </button>
-      <button class="div-tab-btn" id="btn-m-tab-agro" onclick="openTab('agro'); toggleMobileMenu();">
+      </a>
+      <a class="div-tab-btn" id="btn-m-tab-agro" href="agro.html" onclick="toggleMobileMenu();">
         🌾 HR Agro (Rice Export)
-      </button>
-      <button class="div-tab-btn" id="btn-m-tab-gse" onclick="openTab('gse'); toggleMobileMenu();">
+      </a>
+      <a class="div-tab-btn" id="btn-m-tab-gse" href="gse.html" onclick="toggleMobileMenu();">
         ✈️ HR Aero &amp; GSE Engineering
-      </button>
+      </a>
       <button class="div-tab-btn" id="btn-m-tab-about" onclick="scrollToAbout(); toggleMobileMenu();">
         ℹ️ About Us
       </button>
@@ -1288,7 +1292,7 @@
   </header>
 
   <!-- ========================================================================= -->
-  <!-- TAB 1: CORPORATE GATEWAY PORTAL                                           -->
+  <!-- CORPORATE GATEWAY PORTAL                                                 -->
   <!-- ========================================================================= -->
   <main id="view-gateway" class="view-active-animated">
     <div class="container">
@@ -1309,7 +1313,7 @@
         
         <!-- Hero Action Buttons -->
         <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap; margin-bottom:34px;">
-          <a href="#agro-rfq-section" onclick="openTab('agro'); setTimeout(function(){ scrollToAgroSection('agro-rfq-section'); }, 100); return false;" class="hero-btn-primary" style="background:#16a34a; color:#ffffff; font-weight:800; font-size:15px; padding:15px 30px; border-radius:12px; text-decoration:none; display:inline-flex; align-items:center; gap:10px; box-shadow:0 8px 20px rgba(22, 163, 74, 0.4); transition:all 0.25s ease;">
+          <a href="agro.html#agro-rfq-section" class="hero-btn-primary" style="background:#16a34a; color:#ffffff; font-weight:800; font-size:15px; padding:15px 30px; border-radius:12px; text-decoration:none; display:inline-flex; align-items:center; gap:10px; box-shadow:0 8px 20px rgba(22, 163, 74, 0.4); transition:all 0.25s ease;">
             📋 Request a Batch Quality Consultation
           </a>
           <a href="https://wa.me/916006934322?text=Hello%20HR%20Enterprises,%20I%20would%20like%20to%20request%20a%20Batch%20Quality%20Consultation%20for%20Rice%20Import." target="_blank" rel="noopener noreferrer" class="hero-btn-secondary" style="background:#25d366; color:#ffffff; font-weight:800; font-size:15px; padding:15px 30px; border-radius:12px; text-decoration:none; display:inline-flex; align-items:center; gap:10px; box-shadow:0 8px 20px rgba(37, 211, 102, 0.3); transition:all 0.25s ease;">
@@ -1373,9 +1377,9 @@
             </div>
           </div>
           <div style="padding:0 30px 30px;">
-            <button class="gw-enter-btn" style="background:#16a34a; color:#fff;" onclick="openTab('agro')">
+            <a class="gw-enter-btn" style="background:#16a34a; color:#fff;" href="agro.html">
               🌾 Explore Full Rice Catalog &amp; Varieties →
-            </button>
+            </a>
           </div>
         </div>
 
@@ -1400,9 +1404,9 @@
             </div>
           </div>
           <div style="padding:0 30px 30px;">
-            <button class="gw-enter-btn" style="background:#eab308; color:#020617;" onclick="openTab('gse')">
+            <a class="gw-enter-btn" style="background:#eab308; color:#020617;" href="gse.html">
               ✈️ Explore GSE &amp; Engineering Division →
-            </button>
+            </a>
           </div>
         </div>
 
@@ -1546,7 +1550,7 @@
 
         <!-- Direct Action CTAs -->
         <div style="text-align:center; display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
-          <a href="#agro-rfq-section" onclick="openTab('agro'); setTimeout(function(){ scrollToAgroSection('agro-rfq-section'); }, 100); return false;" style="background:#16a34a; color:#ffffff; font-weight:800; font-size:14.5px; padding:14px 28px; border-radius:12px; text-decoration:none; display:inline-flex; align-items:center; gap:8px; box-shadow:0 6px 18px rgba(22, 163, 74, 0.35); transition:all 0.25s ease;">
+          <a href="agro.html#agro-rfq-section" style="background:#16a34a; color:#ffffff; font-weight:800; font-size:14.5px; padding:14px 28px; border-radius:12px; text-decoration:none; display:inline-flex; align-items:center; gap:8px; box-shadow:0 6px 18px rgba(22, 163, 74, 0.35); transition:all 0.25s ease;">
             📋 Request Rice Export Quotation
           </a>
           <a href="https://wa.me/916006934322?text=Hello%20HR%20Enterprises,%20I%20would%20like%20to%20discuss%20our%20rice%20requirements%20with%20your%20team." target="_blank" rel="noopener noreferrer" style="background:#25d366; color:#ffffff; font-weight:800; font-size:14.5px; padding:14px 28px; border-radius:12px; text-decoration:none; display:inline-flex; align-items:center; gap:8px; box-shadow:0 6px 18px rgba(37, 211, 102, 0.3); transition:all 0.25s ease;">
@@ -1708,7 +1712,7 @@
           Don't leave your brand reputation to guesswork. Speak directly with our Quality Assurance team to discuss your specifications, sample verification, or upcoming container requirements.
         </p>
         <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap; margin-bottom:24px;">
-          <a href="#agro-rfq-section" onclick="openTab('agro'); setTimeout(function(){ scrollToAgroSection('agro-rfq-section'); }, 100); return false;" style="background:#f59e0b; color:#020617; font-weight:900; font-size:15px; padding:15px 36px; border-radius:12px; text-decoration:none; display:inline-flex; align-items:center; gap:8px; box-shadow:0 8px 24px rgba(245, 158, 11, 0.4); transition:all 0.25s ease;">
+          <a href="agro.html#agro-rfq-section" style="background:#f59e0b; color:#020617; font-weight:900; font-size:15px; padding:15px 36px; border-radius:12px; text-decoration:none; display:inline-flex; align-items:center; gap:8px; box-shadow:0 8px 24px rgba(245, 158, 11, 0.4); transition:all 0.25s ease;">
             ✉️ Get in Touch
           </a>
           <a href="https://wa.me/916006934322?text=Hello%20HR%20Enterprises,%20I%20would%20like%20to%20discuss%20our%20upcoming%20Rice%20Shipment%20specifications." target="_blank" rel="noopener noreferrer" style="background:rgba(255,255,255,0.15); color:#ffffff; border:1px solid rgba(255,255,255,0.3); font-weight:800; font-size:15px; padding:15px 30px; border-radius:12px; text-decoration:none; display:inline-flex; align-items:center; gap:8px; transition:all 0.25s ease;">
@@ -1723,541 +1727,7 @@
     </div>
   </main>
 
-  <!-- ========================================================================= -->
-  <!-- TAB 2: HR AGRO RICE EXPORT DIVISION WEBSITE                               -->
-  <!-- ========================================================================= -->
-  <section id="view-agro" class="hidden">
-    
-    <!-- Agro Subnavigation -->
-    <nav class="agro-subnav">
-      <div class="container subnav-flex">
-        <div style="display:flex; align-items:center; gap:8px;">
-          <span style="font-size:12px; font-weight:800; color:#bbf7d0; letter-spacing:0.4px; background:rgba(255,255,255,0.12); padding:5px 12px; border-radius:6px; border:1px solid rgba(255,255,255,0.25);">
-            🌾 HR AGRO DIVISION • APEDA &amp; DGFT REGISTERED
-          </span>
-        </div>
-        <div class="subnav-links">
-          <button onclick="scrollToAbout()">ℹ️ About Us</button>
-          <button onclick="scrollToAgroSection('agro-brochure')">Brochure Pages</button>
-          <button onclick="scrollToAgroSection('agro-varieties')">Rice Varieties</button>
-          <button onclick="scrollToAgroSection('agro-rfq-section')" style="background:#d97706; border-color:#f59e0b; color:#fff;">Request FOB/CIF Quote</button>
-          <a href="https://wa.me/916006934322?text=Hi%20HR%20Enterprises,%20I%20am%20interested%20in%20Rice%20Export%20quotation." target="_blank" style="background:#22c55e; border-color:#16a34a; color:#fff;">💬 WhatsApp RFQ</a>
-        </div>
-      </div>
-    </nav>
-
-    <!-- Agro Content Container -->
-    <div class="container" style="padding-top:32px; padding-bottom:60px;">
-      
-      <!-- Division Intro Banner with Working Actions -->
-      <div class="reveal-on-scroll" style="background:#14532d; color:#fff; border-radius:16px; padding:28px; margin-bottom:32px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:20px; box-shadow:0 12px 30px rgba(20,83,45,0.25);">
-        <div>
-          <span style="background:rgba(255,255,255,0.2); padding:4px 10px; border-radius:6px; font-size:11px; font-weight:800; letter-spacing:0.5px;">APEDA &amp; DGFT REGISTERED EXPORTER</span>
-          <h2 style="font-size:28px; font-weight:900; margin-top:8px;">HR Enterprises — Rice Export Division</h2>
-          <p style="font-size:13px; color:#bbf7d0; margin-top:4px;">
-            Garfoor Bagh, Tibri Road, Gurdaspur, Punjab - 143531, India | Email: sales@hrglobalimportexport.com / hrglobalimportexport@gmail.com
-          </p>
-        </div>
-        <div style="display:flex; gap:12px; flex-wrap:wrap;">
-          <button onclick="scrollToAgroSection('agro-rfq-section')" style="background:#f59e0b; color:#020617; font-weight:900; padding:12px 22px; border-radius:10px; border:none; cursor:pointer; font-size:13px; display:inline-flex; align-items:center; gap:6px;">
-            Request Export Price List →
-          </button>
-          <a href="https://wa.me/916006934322?text=Hello%20HR%20Enterprises,%20please%20send%20the%20latest%20FOB/CIF%20Rice%20Export%20Price%20List." target="_blank" style="background:rgba(255,255,255,0.15); color:#fff; border:1px solid rgba(255,255,255,0.3); font-weight:800; padding:12px 18px; border-radius:10px; text-decoration:none; font-size:13px; display:inline-flex; align-items:center; gap:6px;">
-            💬 Quick WhatsApp Chat
-          </a>
-        </div>
-      </div>
-
-      <!-- Canva Official Catalog Pages Presentation with Working Page Jump Buttons -->
-      <div id="agro-brochure" class="canva-gallery">
-        <div style="text-align:center; margin-bottom:20px;" class="reveal-on-scroll">
-          <span style="color:#14532d; font-size:12px; font-weight:900; letter-spacing:1px; text-transform:uppercase;">OFFICIAL EXPORT CATALOG</span>
-          <h3 style="font-size:28px; font-weight:900; color:#14532d;">Verified Product Specifications &amp; Quality Profile</h3>
-          <p style="color:#64748b; font-size:13px; margin-top:6px;">Click any button below to jump straight to that section of the official brochure:</p>
-        </div>
-
-        <!-- Interactive Page Selector Bar -->
-        <div class="brochure-filter-bar reveal-on-scroll">
-          <button class="brochure-jump-btn" onclick="jumpToCanvaPage('canva-p1')">📄 Page 1: Overview</button>
-          <button class="brochure-jump-btn" onclick="jumpToCanvaPage('canva-p2')">🌾 Page 2: Basmati Varieties</button>
-          <button class="brochure-jump-btn" onclick="jumpToCanvaPage('canva-p3')">🍚 Page 3: Non-Basmati</button>
-          <button class="brochure-jump-btn" onclick="jumpToCanvaPage('canva-p4')">📦 Page 4: Packaging</button>
-          <button class="brochure-jump-btn" onclick="jumpToCanvaPage('canva-p5')">🚢 Page 5: Global Ports</button>
-        </div>
-
-        <!-- Page 1 -->
-        <div class="canva-page-frame reveal-on-scroll" id="canva-p1">
-          <span class="canva-page-indicator">Page 1 of 5</span>
-          <img src="images/img-canva-1.webp" alt="HR Enterprises Rice Export Brochure Page 1" loading="lazy">
-        </div>
-
-        <!-- Page 2 -->
-        <div class="canva-page-frame reveal-on-scroll" id="canva-p2">
-          <span class="canva-page-indicator">Page 2 of 5</span>
-          <img src="images/img-canva-2.webp" alt="HR Enterprises Rice Export Brochure Page 2" loading="lazy">
-        </div>
-
-        <!-- Page 3 -->
-        <div class="canva-page-frame reveal-on-scroll" id="canva-p3">
-          <span class="canva-page-indicator">Page 3 of 5</span>
-          <img src="images/img-canva-3.webp" alt="HR Enterprises Rice Export Brochure Page 3" loading="lazy">
-        </div>
-
-        <!-- Page 4 -->
-        <div class="canva-page-frame reveal-on-scroll" id="canva-p4">
-          <span class="canva-page-indicator">Page 4 of 5</span>
-          <img src="images/img-canva-4.webp" alt="HR Enterprises Rice Export Brochure Page 4" loading="lazy">
-        </div>
-
-        <!-- Page 5 -->
-        <div class="canva-page-frame reveal-on-scroll" id="canva-p5">
-          <span class="canva-page-indicator">Page 5 of 5</span>
-          <img src="images/img-canva-5.webp" alt="HR Enterprises Rice Export Brochure Page 5" loading="lazy">
-        </div>
-      </div>
-
-      <!-- Rice Grades Specification Cards with WORKING Action Buttons -->
-      <div id="agro-varieties" style="margin-top:40px;">
-        <div style="text-align:center; max-width:800px; margin:0 auto 30px;" class="reveal-on-scroll">
-          <span style="font-size:12px; font-weight:900; color:#14532d; text-transform:uppercase; letter-spacing:1px;">VARIETIES &amp; PACKAGING</span>
-          <h3 style="font-size:28px; font-weight:900; color:#14532d; margin-top:4px;">Export Rice Grades &amp; Container Specifications</h3>
-          <p style="color:#64748b; font-size:13px; margin-top:4px;">Select any variety below to auto-fill the RFQ quote inquiry form:</p>
-        </div>
-
-        <div class="grid-3">
-          
-          <!-- Variety Card 1 -->
-          <div class="agro-card reveal-on-scroll delay-1">
-            <div>
-              <span style="background:#dcfce7; color:#166534; font-size:11px; font-weight:800; padding:4px 10px; border-radius:6px;">PREMIUM EXTRA LONG GRAIN</span>
-              <h4 style="font-size:20px; font-weight:900; color:#14532d; margin-top:10px;">1121 &amp; 1509 Basmati Rice</h4>
-              <p style="font-size:13px; color:#475569; margin:10px 0; line-height:1.5;">
-                Available in Steam, Creamy Sella, Golden Sella &amp; Raw. 8.35mm+ Extra Long Grain, rich natural aroma, 100% Sortex clean, elongation ratio 2.5x upon cooking.
-              </p>
-              <p style="font-size:12px; font-weight:800; color:#d97706;">
-                📦 Packing: 5kg, 10kg, 25kg, 50kg PP / BOPP / Non-Woven / Jute
-              </p>
-            </div>
-            <button type="button" class="agro-card-btn" onclick="prefillAgroRFQ('1121 & 1509 Basmati Rice (Steam / Sella)')">
-              Request 1121/1509 Basmati Quote →
-            </button>
-          </div>
-
-          <!-- Variety Card 2 -->
-          <div class="agro-card reveal-on-scroll delay-2">
-            <div>
-              <span style="background:#fef3c7; color:#92400e; font-size:11px; font-weight:800; padding:4px 10px; border-radius:6px;">HIGH VOLUME STAPLE</span>
-              <h4 style="font-size:20px; font-weight:900; color:#14532d; margin-top:10px;">IR-64 Parboiled &amp; White Rice</h4>
-              <p style="font-size:13px; color:#475569; margin:10px 0; line-height:1.5;">
-                High-volume staple non-basmati rice for West &amp; East African markets. Available in 5% Broken and 25% Broken grades with uniform polish and low chalkiness.
-              </p>
-              <p style="font-size:12px; font-weight:800; color:#d97706;">
-                🚢 Ports: Mundra, Kakinada &amp; JNPT (Nhava Sheva) to Global Ports
-              </p>
-            </div>
-            <button type="button" class="agro-card-btn" onclick="prefillAgroRFQ('IR-64 Parboiled & White Rice (5% / 25% Broken)')">
-              Request IR-64 Parboiled Quote →
-            </button>
-          </div>
-
-          <!-- Variety Card 3 -->
-          <div class="agro-card reveal-on-scroll delay-3">
-            <div>
-              <span style="background:#e0f2fe; color:#0369a1; font-size:11px; font-weight:800; padding:4px 10px; border-radius:6px;">CATERING &amp; SPECIALTY</span>
-              <h4 style="font-size:20px; font-weight:900; color:#14532d; margin-top:10px;">PR-11, 1401 &amp; Sona Masoori</h4>
-              <p style="font-size:13px; color:#475569; margin:10px 0; line-height:1.5;">
-                Premium medium and long-grain catering grades with SGS / Bureau Veritas pre-shipment inspection, Fumigation, and Phytosanitary certificates.
-              </p>
-              <p style="font-size:12px; font-weight:800; color:#d97706;">
-                🏷️ Custom Buyer Private Labeling (OEM) Supported
-              </p>
-            </div>
-            <button type="button" class="agro-card-btn" onclick="prefillAgroRFQ('PR-11, 1401 & Sona Masoori Non-Basmati')">
-              Request Non-Basmati Quote →
-            </button>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Functional Agro RFQ Form with WORKING Submission & WhatsApp Handlers -->
-      <div id="agro-rfq-section" class="rfq-box reveal-on-scroll" style="background:#14532d; color:#ffffff;">
-        <span style="background:rgba(255,255,255,0.2); padding:4px 10px; border-radius:6px; font-size:11px; font-weight:800; letter-spacing:0.5px;">DIRECT MILL EXPORT QUOTE</span>
-        <h3 style="font-size:26px; font-weight:900; margin-top:8px;">Request FOB / CIF Rice Export Quotation</h3>
-        <p style="font-size:13px; color:#bbf7d0; margin-top:4px;">
-          Direct dispatch from Punjab processing mills. Inquiries delivered directly to <strong>sales@hrglobalimportexport.com</strong> and <strong>hrglobalimportexport@gmail.com</strong>
-        </p>
-
-        <form id="form-agro-rfq" onsubmit="handleRFQSubmit(event, 'HR Agro Rice Export')" class="form-grid">
-          <div class="form-group">
-            <label>Buyer &amp; Company Name *</label>
-            <input class="form-input" id="agro-buyer-name" name="buyer_name" placeholder="e.g. John Doe - Al Baraka Trading LLC" required>
-          </div>
-          <div class="form-group">
-            <label>Official Email Address *</label>
-            <input class="form-input" id="agro-buyer-email" type="email" name="buyer_email" placeholder="e.g. procurement@buyercompany.com" required>
-          </div>
-          <div class="form-group">
-            <label>WhatsApp / Phone Number *</label>
-            <input class="form-input" id="agro-buyer-phone" type="tel" name="buyer_phone" placeholder="e.g. +971 50 123 4567" required>
-          </div>
-          <div class="form-group">
-            <label>Rice Variety &amp; Grade *</label>
-            <input class="form-input" id="agro-variety-input" name="variety" placeholder="e.g. 1121 Steam Basmati / IR-64 5% Parboiled" required>
-          </div>
-          <div class="form-group">
-            <label>Quantity (MT / Containers) *</label>
-            <input class="form-input" id="agro-quantity-input" name="quantity" placeholder="e.g. 5 Containers (125 MT) monthly" required>
-          </div>
-          <div class="form-group">
-            <label>Destination Port &amp; Terms (FOB/CIF) *</label>
-            <input class="form-input" id="agro-destination-input" name="destination" placeholder="e.g. CIF Jebel Ali / CIF Tema / FOB Mundra" required>
-          </div>
-          
-          <div class="form-dual-actions">
-            <button type="submit" class="btn-agro-submit">
-              📩 Send Official Rice Export Inquiry (Email)
-            </button>
-            <button type="button" class="btn-agro-wa" onclick="sendAgroRFQViaWhatsApp()">
-              💬 Send via WhatsApp Instead
-            </button>
-          </div>
-        </form>
-        <div id="agro-form-status" style="margin-top:14px; font-size:13px; text-align:center; display:none; padding:12px; background:rgba(0,0,0,0.25); border-radius:8px;"></div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ========================================================================= -->
-  <!-- TAB 3: HR AERO & GSE ENGINEERING DIVISION WEBSITE                         -->
-  <!-- ========================================================================= -->
-  <section id="view-gse" class="hidden">
-    
-    <!-- GSE Subnavigation -->
-    <nav class="gse-subnav">
-      <div class="container subnav-flex">
-        <div style="display:flex; align-items:center; gap:8px;">
-          <span style="font-size:12px; font-weight:800; color:#fde047; letter-spacing:0.4px; background:rgba(234,179,8,0.15); padding:5px 12px; border-radius:6px; border:1px solid rgba(234,179,8,0.4);">
-            🛡️ MSME, STARTUP INDIA &amp; GST REGISTERED ENTERPRISE
-          </span>
-        </div>
-        <div class="subnav-links">
-          <button onclick="scrollToGSESection('gse-catalog-section')">Equipment Catalog</button>
-          <button onclick="scrollToGSESection('gse-pedigree-section')">Quality &amp; Certification</button>
-          <button onclick="scrollToGSESection('gse-rfq-section')" style="background:#eab308; color:#020617; font-weight:900; border-color:#fde047;">Request GSE Quote</button>
-        </div>
-      </div>
-    </nav>
-
-    <!-- GSE Hero Banner -->
-    <div class="gse-hero">
-      <div class="container grid-2" style="align-items:center;">
-        <div class="reveal-on-scroll">
-          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px;">
-            <span class="gw-badge" style="background:rgba(234, 179, 8, 0.2); color:#fde047; border-color:rgba(234, 179, 8, 0.5); margin-bottom:0; font-size:11px;">
-              🛡️ MSME, Startup India &amp; GST Registered Enterprise
-            </span>
-            <span class="gw-badge" style="background:rgba(255, 255, 255, 0.08); color:#cbd5e1; border-color:rgba(255, 255, 255, 0.2); margin-bottom:0; font-size:11px;">
-              AIRPORT RAMP GSE • MRO HANGARS • ELECTRIC VEHICLES
-            </span>
-          </div>
-          <h2 style="font-size:38px; font-weight:900; line-height:1.2; margin:14px 0;">
-            Ground Support Equipment (GSE) &amp; Industrial Electric Vehicles
-          </h2>
-          <p style="color:#cbd5e1; font-size:15px; margin-bottom:24px; line-height:1.6;">
-            Precision-engineered Battery-Operated Platform Trucks, Mid-Cockpit Electric Utility Vehicles, IATA-compliant Towable Baggage Trailers, Electro-Hydraulic Scissor Lift Trolleys, and Towable Aircraft Boarding Staircases.
-          </p>
-          <div style="display:flex; gap:14px; flex-wrap:wrap;">
-            <button onclick="scrollToGSESection('gse-rfq-section')" style="display:inline-block; background:#eab308; color:#020617; font-weight:900; padding:13px 24px; border-radius:10px; border:none; cursor:pointer; font-size:14px;">
-              Request Technical Datasheet &amp; Price →
-            </button>
-            <a href="mailto:sales@hrglobalimportexport.com" onclick="openMailLink('sales@hrglobalimportexport.com', 'Direct GSE Engineering Inquiry - HR Enterprises', event)" style="display:inline-block; background:rgba(255,255,255,0.1); color:#fff; border:1px solid #475569; font-weight:800; padding:13px 20px; border-radius:10px; text-decoration:none; font-size:14px; cursor:pointer;">
-              Direct Engineering Inquiry
-            </a>
-          </div>
-        </div>
-        <div class="reveal-on-scroll delay-2" style="border-radius:18px; overflow:hidden; border:2px solid #eab308; background:#020617; height:320px; box-shadow:0 12px 32px rgba(0,0,0,0.4);">
-          <img src="images/img-gse-hero.webp" style="width:100%; height:100%; object-fit:cover;" alt="Aircraft Boarding Staircase Hero Shot" loading="lazy">
-        </div>
-      </div>
-    </div>
-
-    <!-- 6 GSE PRODUCTS CATALOG -->
-    <div class="container" id="gse-catalog-section" style="padding:52px 20px;">
-      
-      <div style="text-align:center; max-width:800px; margin:0 auto 40px;" class="reveal-on-scroll">
-        <span style="font-size:12px; font-weight:900; color:#b45309; text-transform:uppercase; letter-spacing:1px;">EQUIPMENT PORTFOLIO</span>
-        <h2 style="font-size:32px; font-weight:900; color:#0f172a; margin-top:6px;">Airport GSE &amp; Electric Platform Trolleys</h2>
-        <p style="color:#b45309; font-size:13px; font-weight:800; margin-top:6px;">
-          🛡️ MSME, Startup India &amp; GST Registered Enterprise
-        </p>
-        <p style="color:#64748b; font-size:14px; margin-top:4px;">Custom-manufactured to customer payload specifications, airport ramp regulations, and MRO operational requirements.</p>
-      </div>
-
-      <div class="grid-3" id="gse-cards-grid">
-
-        <!-- GSE ITEM 1: Battery Operated Platform Trolley -->
-        <div class="gse-card reveal-on-scroll delay-1">
-          <div>
-            <div class="gse-img-box" style="background:#ffffff;">
-              <img src="images/img-gse-1.webp" style="object-fit:contain; padding:10px;" alt="Battery Operated Platform Trolley" loading="lazy">
-              <span class="gse-model-tag">Model: HR-BOPT-2000 • 2T to 3T</span>
-            </div>
-            <div style="padding:24px;">
-              <h3 style="font-size:18px; font-weight:900; margin-bottom:8px; color:#0f172a;">
-                Battery-Operated Sit-Down Electric Platform Truck (Burden Carrier)
-              </h3>
-              <p style="font-size:13px; color:#475569; line-height:1.5;">
-                Heavy-duty zero-emission electric platform trolley featuring a dual-seat forward operator cabin, automotive steering wheel, twin rectangular LED headlights, amber turn indicators, and a reinforced flat steel cargo bed for airport terminals, MRO hangars, and industrial plants.
-              </p>
-              <table class="spec-table">
-                <tbody>
-                  <tr><td>Rated Load Capacity</td><td>2,000 kg / 3,000 kg</td></tr>
-                  <tr><td>Power &amp; Controller</td><td>48V / 72V Traction Battery + AC Drive</td></tr>
-                  <tr><td>Wheels &amp; Tires</td><td>4-Wheel Solid Moulded Puncture-Proof</td></tr>
-                  <tr><td>Travel Speed / Range</td><td>15–20 km/h | 60–80 km per charge</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <div style="padding:0 24px 24px;">
-            <button onclick="prefillGSERFQ('HR-BOPT-2000 Electric Platform Truck')" style="display:block; width:100%; border:none; cursor:pointer; text-align:center; background:#0f172a; color:#eab308; padding:12px; border-radius:10px; font-size:12px; font-weight:900;">
-              Inquire Price &amp; Datasheet →
-            </button>
-          </div>
-        </div>
-
-        <!-- GSE ITEM 2: Golden Electric Utility Cart -->
-        <div class="gse-card reveal-on-scroll delay-2">
-          <div>
-            <div class="gse-img-box">
-              <img src="images/img-gse-2.webp" alt="Mid-Cockpit Electric Utility Cart" loading="lazy">
-              <span class="gse-model-tag">Model: HR-EUC-1500 • Mid-Cockpit</span>
-            </div>
-            <div style="padding:24px;">
-              <h3 style="font-size:18px; font-weight:900; margin-bottom:8px; color:#0f172a;">
-                Heavy-Duty Mid-Cockpit Electric Deck Utility Cart
-              </h3>
-              <p style="font-size:13px; color:#475569; line-height:1.5;">
-                High-clearance industrial electric utility vehicle designed with an elevated center operator seat and steering console, full-length anti-slip diamond-plate steel deck for long aviation spares, heavy-duty leaf-spring axle suspension, and rugged lugged traction tires.
-              </p>
-              <table class="spec-table">
-                <tbody>
-                  <tr><td>Load Capacity</td><td>1,500 kg – 2,500 kg</td></tr>
-                  <tr><td>Platform Deck</td><td>Full-Length Anti-Slip Checkered Steel</td></tr>
-                  <tr><td>Suspension &amp; Axle</td><td>Heavy-Duty Multi-Leaf Spring + Electric Axle</td></tr>
-                  <tr><td>Primary Use</td><td>Tarmac Line Maintenance &amp; Long Spares</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <div style="padding:0 24px 24px;">
-            <button onclick="prefillGSERFQ('HR-EUC-1500 Mid-Cockpit Utility Cart')" style="display:block; width:100%; border:none; cursor:pointer; text-align:center; background:#0f172a; color:#eab308; padding:12px; border-radius:10px; font-size:12px; font-weight:900;">
-              Inquire Price &amp; Datasheet →
-            </button>
-          </div>
-        </div>
-
-        <!-- GSE ITEM 3: Airport GSE Baggage Trailer -->
-        <div class="gse-card reveal-on-scroll delay-3">
-          <div>
-            <div class="gse-img-box">
-              <img src="images/img-gse-3.webp" alt="Airport GSE Baggage Cargo Trailer" loading="lazy">
-              <span class="gse-model-tag">Model: HR-AE06 • IATA / AHM Compliant</span>
-            </div>
-            <div style="padding:24px;">
-              <h3 style="font-size:18px; font-weight:900; margin-bottom:8px; color:#0f172a;">
-                Airport GSE Towable Baggage &amp; Cargo Trailer Dolly
-              </h3>
-              <p style="font-size:13px; color:#475569; line-height:1.5;">
-                Standard airport apron towable cargo and baggage cart with front/rear yellow safety end-racks, hot-dip galvanized checkered steel deck, 360° fifth-wheel turntable steering, towbar-actuated parking brake (locks when raised or dropped), and rear spring hitch for multi-trailer train towing.
-              </p>
-              <table class="spec-table">
-                <tbody>
-                  <tr><td>Payload / Tare Weight</td><td>2,000 kg Capacity | ~500 kg Tare</td></tr>
-                  <tr><td>Overall Dimensions</td><td>3950 × 1760 × 1100 mm (Deck: 2460×1760)</td></tr>
-                  <tr><td>Steering &amp; Braking</td><td>Turntable (&lt;3.5m Radius) + Towbar Brake</td></tr>
-                  <tr><td>Towing Speed / Tires</td><td>25 km/h Max | 400-8 Solid Rubber Tires</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <div style="padding:0 24px 24px;">
-            <button onclick="prefillGSERFQ('HR-AE06 Baggage Trailer Dolly')" style="display:block; width:100%; border:none; cursor:pointer; text-align:center; background:#0f172a; color:#eab308; padding:12px; border-radius:10px; font-size:12px; font-weight:900;">
-              Inquire Price &amp; Datasheet →
-            </button>
-          </div>
-        </div>
-
-        <!-- GSE ITEM 4: Mobile Scissor Lift Trolley -->
-        <div class="gse-card reveal-on-scroll delay-4">
-          <div>
-            <div class="gse-img-box">
-              <img src="images/img-gse-4.webp" alt="Hydraulic Scissor Lift Platform Trolley" loading="lazy">
-              <span class="gse-model-tag">Model: HR-SLT-1000 • Double Scissor Lift</span>
-            </div>
-            <div style="padding:24px;">
-              <h3 style="font-size:18px; font-weight:900; margin-bottom:8px; color:#0f172a;">
-                Self-Propelled Electro-Hydraulic Double-Scissor Lift Trolley
-              </h3>
-              <p style="font-size:13px; color:#475569; line-height:1.5;">
-                Heavy-duty mobile elevating work table and MRO component loader featuring a high-stability double-scissor hydraulic lifting mechanism, lipped safety tray deck, motorized front differential drive axle, rear heavy-duty swivel casters, and perimeter bumper protection.
-              </p>
-              <table class="spec-table">
-                <tbody>
-                  <tr><td>Rated Lift Capacity</td><td>500 kg – 1,500 kg</td></tr>
-                  <tr><td>Elevation Range</td><td>450 mm (Collapsed) to 1,800 mm (Max)</td></tr>
-                  <tr><td>Hydraulic Safety</td><td>Dual Scissor + Overload &amp; Hose-Burst Valve</td></tr>
-                  <tr><td>Application</td><td>Aircraft Avionics, Wheel/Brake &amp; Tooling Lift</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <div style="padding:0 24px 24px;">
-            <button onclick="prefillGSERFQ('HR-SLT-1000 Scissor Lift Trolley')" style="display:block; width:100%; border:none; cursor:pointer; text-align:center; background:#0f172a; color:#eab308; padding:12px; border-radius:10px; font-size:12px; font-weight:900;">
-              Inquire Price &amp; Datasheet →
-            </button>
-          </div>
-        </div>
-
-        <!-- GSE ITEM 5: Aircraft Passenger Boarding Staircase -->
-        <div class="gse-card reveal-on-scroll delay-5">
-          <div>
-            <div class="gse-img-box">
-              <img src="images/img-gse-5.webp" alt="Towable Aircraft Boarding Staircase" loading="lazy">
-              <span class="gse-model-tag">Model: HR-APS-3800 • Hangar &amp; Ramp Access</span>
-            </div>
-            <div style="padding:24px;">
-              <h3 style="font-size:18px; font-weight:900; margin-bottom:8px; color:#0f172a;">
-                Towable Aircraft Passenger Staircase &amp; Maintenance Access Stand
-              </h3>
-              <p style="font-size:13px; color:#475569; line-height:1.5;">
-                Heavy-duty mobile aircraft boarding and fuselage maintenance access staircase built on a rigid structural steel truss chassis. Equipped with anti-slip aluminum tread steps, full-height yellow safety side panels, stainless steel handrails, non-marking rubber fuselage bumper, and 4 screw-down outrigger jacks.
-              </p>
-              <table class="spec-table">
-                <tbody>
-                  <tr><td>Top Platform Height</td><td>2,200 mm – 3,800 mm (Fixed / Adjustable)</td></tr>
-                  <tr><td>Fuselage Protection</td><td>Full-Width Cylindrical Rubber Nose Bumper</td></tr>
-                  <tr><td>Ground Stabilization</td><td>4 Mechanical Screw-Down Outrigger Jacks</td></tr>
-                  <tr><td>Steps &amp; Handrails</td><td>Anti-Slip Diamond Tread + SS Tubular Rails</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <div style="padding:0 24px 24px;">
-            <button onclick="prefillGSERFQ('HR-APS-3800 Aircraft Boarding Staircase')" style="display:block; width:100%; border:none; cursor:pointer; text-align:center; background:#0f172a; color:#eab308; padding:12px; border-radius:10px; font-size:12px; font-weight:900;">
-              Inquire Price &amp; Datasheet →
-            </button>
-          </div>
-        </div>
-
-        <!-- GSE ITEM 6: Aircraft Maintenance & Service Stair -->
-        <div class="gse-card reveal-on-scroll delay-6">
-          <div>
-            <div class="gse-img-box">
-              <img src="images/img-gse-6.webp" alt="Aircraft Maintenance Access Stand" loading="lazy">
-              <span class="gse-model-tag">Model: HR-EFC-1000 • Maintenance &amp; Ramp</span>
-            </div>
-            <div style="padding:24px;">
-              <h3 style="font-size:18px; font-weight:900; margin-bottom:8px; color:#0f172a;">
-                Aircraft Maintenance &amp; Passenger Service Access Stand
-              </h3>
-              <p style="font-size:13px; color:#475569; line-height:1.5;">
-                Specialized aircraft ground-support equipment engineered for passenger boarding assistance and hangar maintenance access. Built with durable structural trusses, non-slip wide steps, operator tiller handle, and heavy-duty industrial pneumatic/solid tires.
-              </p>
-              <table class="spec-table">
-                <tbody>
-                  <tr><td>Load Capacity</td><td>1,000 kg – 2,000 kg</td></tr>
-                  <tr><td>Steering &amp; Controls</td><td>Towable Tiller / Manual Steering Handle</td></tr>
-                  <tr><td>Platform Height</td><td>Custom built as per aircraft fleet requirement</td></tr>
-                  <tr><td>Tires</td><td>Heavy-Duty 4-Wheel Industrial Solid/Pneumatic</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <div style="padding:0 24px 24px;">
-            <button onclick="prefillGSERFQ('HR-EFC-1000 Maintenance Access Stand')" style="display:block; width:100%; border:none; cursor:pointer; text-align:center; background:#0f172a; color:#eab308; padding:12px; border-radius:10px; font-size:12px; font-weight:900;">
-              Inquire Price &amp; Datasheet →
-            </button>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Quality, Certification & Logistics Section -->
-      <div id="gse-pedigree-section" class="grid-2" style="margin-top:48px;">
-        <div class="pedigree-box reveal-on-scroll delay-1">
-          <h4 style="color:#eab308; font-size:18px; font-weight:900; margin-bottom:8px;">📐 Proof-Load &amp; MTC Certified</h4>
-          <p style="font-size:13px; color:#cbd5e1; line-height:1.6;">
-            All GSE trailers, passenger staircases, and electro-hydraulic lift trolleys undergo strict dimensional verification, weld NDT inspections, and certified proof-load testing prior to factory dispatch.
-          </p>
-        </div>
-        <div class="pedigree-box reveal-on-scroll delay-2">
-          <h4 style="color:#eab308; font-size:18px; font-weight:900; margin-bottom:8px;">🚢 Domestic &amp; Global Supply</h4>
-          <p style="font-size:13px; color:#cbd5e1; line-height:1.6;">
-            Supplying commercial airports, private airlines, defense airbases, and industrial campuses across India, Gulf/GCC, and African regions via sea freight through Mundra and JNPT ports.
-          </p>
-        </div>
-      </div>
-
-      <!-- Functional GSE RFQ Form -->
-      <div id="gse-rfq-section" class="rfq-box reveal-on-scroll" style="background:#0f172a; color:#ffffff;">
-        <span style="background:rgba(234, 179, 8, 0.2); color:#fde047; padding:4px 10px; border-radius:6px; font-size:11px; font-weight:800; letter-spacing:0.5px;">
-          TECHNICAL DATASHEET &amp; COMMERCIAL RFQ
-        </span>
-        <h3 style="font-size:26px; font-weight:900; color:#eab308; margin-top:8px;">
-          Request GSE Quotation / Engineering Specifications
-        </h3>
-        <p style="font-size:13px; color:#fde047; font-weight:700; margin-top:4px;">
-          HR Enterprises • MSME, Startup India &amp; GST Registered Enterprise • Punjab, India
-        </p>
-        <p style="font-size:13px; color:#cbd5e1; margin-top:2px;">
-          Send your technical queries directly to <strong>sales@hrglobalimportexport.com</strong> or <strong>hrglobalimportexport@gmail.com</strong>
-        </p>
-
-        <form id="form-gse-rfq" onsubmit="handleRFQSubmit(event, 'HR Aero & GSE Engineering')" class="form-grid">
-          <div class="form-group">
-            <label>Full Name &amp; Organization *</label>
-            <input class="form-input" id="gse-buyer-name" name="buyer_name" placeholder="e.g. Capt. Rajesh Sharma - Apex Aviation MRO" required>
-          </div>
-          <div class="form-group">
-            <label>Official Email Address *</label>
-            <input class="form-input" id="gse-buyer-email" type="email" name="buyer_email" placeholder="e.g. procurement@aviationmro.com" required>
-          </div>
-          <div class="form-group">
-            <label>Phone / WhatsApp Number *</label>
-            <input class="form-input" id="gse-buyer-phone" type="tel" name="buyer_phone" placeholder="e.g. +91 60069 34322" required>
-          </div>
-          <div class="form-group">
-            <label>Equipment Model / Type *</label>
-            <input class="form-input" id="gse-equipment-input" name="variety" placeholder="e.g. HR-BOPT-2000 Electric Platform Truck" required>
-          </div>
-          <div class="form-group">
-            <label>Quantity &amp; Required Payload *</label>
-            <input class="form-input" id="gse-quantity-input" name="quantity" placeholder="e.g. 4 Units, 3-Ton Capacity" required>
-          </div>
-          <div class="form-group">
-            <label>Delivery Airport / Location *</label>
-            <input class="form-input" id="gse-destination-input" name="destination" placeholder="e.g. Delhi IGI Airport / CIF Dubai Airport" required>
-          </div>
-          
-          <div class="form-dual-actions">
-            <button type="submit" class="btn-agro-submit" style="background:#eab308; color:#020617;">
-              ✈️ Send GSE Engineering RFQ (Email)
-            </button>
-            <button type="button" class="btn-agro-wa" onclick="sendGSERFQViaWhatsApp()">
-              💬 Send via WhatsApp Instead
-            </button>
-          </div>
-        </form>
-        <div id="gse-form-status" style="margin-top:14px; font-size:13px; text-align:center; display:none; padding:12px; background:rgba(0,0,0,0.25); border-radius:8px;"></div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ================= FLOATING WHATSAPP BUTTON ================= -->
+<!-- ================= FLOATING WHATSAPP BUTTON ================= -->
   <a href="https://wa.me/916006934322?text=Hello%20HR%20Enterprises,%20I%20would%20like%20to%20request%20an%20RFQ%20for%20your%20products." 
      target="_blank" 
      rel="noopener noreferrer" 
@@ -2277,13 +1747,13 @@
           <strong style="color:#ffffff; font-size:16px;">HR ENTERPRISES (HR Global Import Export)</strong>
           <p style="margin-top:4px; font-size:12px;">Garfoor Bagh, Tibri Road, Gurdaspur, Punjab - 143531, India</p>
           <p style="font-size:12px;">MSME, Startup India &amp; GST Registered Enterprise</p>
-          <p style="font-size:12px; margin-top:2px;">💬 WhatsApp: <a href="https://wa.me/916006934322" target="_blank" style="color:#22c55e; text-decoration:none;">+91 60069 34322</a> / <a href="https://wa.me/919611339404" target="_blank" style="color:#22c55e; text-decoration:none;">+91 96113 39404</a></p>
+          <p style="font-size:12px; margin-top:2px;">💬 WhatsApp: <a href="https://wa.me/916006934322" target="_blank" rel="noopener noreferrer" style="color:#22c55e; text-decoration:none;">+91 60069 34322</a> / <a href="https://wa.me/919611339404" target="_blank" rel="noopener noreferrer" style="color:#22c55e; text-decoration:none;">+91 96113 39404</a></p>
         </div>
         <div class="footer-links">
-          <a onclick="scrollToAbout()" style="cursor:pointer;">About Us</a>
-          <a onclick="openTab('gateway')" style="cursor:pointer;">Corporate Home</a>
-          <a onclick="openTab('agro')" style="cursor:pointer;">Rice Export Division</a>
-          <a onclick="openTab('gse')" style="cursor:pointer;">GSE Engineering Division</a>
+          <a href="#about-us" onclick="scrollToAbout(); return false;" style="cursor:pointer;">About Us</a>
+          <a href="/">Corporate Home</a>
+          <a href="agro.html">Rice Export Division</a>
+          <a href="gse.html">GSE Engineering Division</a>
           <a href="mailto:sales@hrglobalimportexport.com" onclick="openMailLink('sales@hrglobalimportexport.com', 'Inquiry - HR Enterprises', event)">sales@hrglobalimportexport.com</a>
         </div>
       </div>
@@ -2297,168 +1767,16 @@
   <script>
     // Smooth scroll to About Us section
     function scrollToAbout() {
-      const gatewayEl = document.getElementById('view-gateway');
-      if (gatewayEl && gatewayEl.classList.contains('hidden')) {
-        openTab('gateway');
+      const el = document.getElementById('about-us');
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
-      setTimeout(function() {
-        const el = document.getElementById('about-us');
-        if (el) {
-          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-      }, 120);
-    }
-
-    // Tab switching between Corporate Home, Agro, and GSE
-    function openTab(tabName) {
-      ['gateway', 'agro', 'gse'].forEach(function(t) {
-        const viewEl = document.getElementById('view-' + t);
-        const btnDesk = document.getElementById('btn-tab-' + t);
-        const btnMob = document.getElementById('btn-m-tab-' + t);
-
-        if (viewEl) {
-          viewEl.classList.add('hidden');
-          viewEl.classList.remove('view-active-animated');
-        }
-        if (btnDesk) btnDesk.classList.remove('active');
-        if (btnMob) btnMob.classList.remove('active');
-      });
-
-      const targetView = document.getElementById('view-' + tabName);
-      const targetBtnDesk = document.getElementById('btn-tab-' + tabName);
-      const targetBtnMob = document.getElementById('btn-m-tab-' + tabName);
-
-      if (targetView) {
-        targetView.classList.remove('hidden');
-        void targetView.offsetWidth;
-        targetView.classList.add('view-active-animated');
-      }
-      if (targetBtnDesk) targetBtnDesk.classList.add('active');
-      if (targetBtnMob) targetBtnMob.classList.add('active');
-
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      setTimeout(checkScrollAnimations, 100);
     }
 
     // Toggle Mobile Navigation Drawer
     function toggleMobileMenu() {
       const drawer = document.getElementById('mobile-drawer');
-      drawer.classList.toggle('open');
-    }
-
-    // Smooth scroll for Agro section internal anchors with navbar offset
-    function scrollToAgroSection(sectionId) {
-      const el = document.getElementById(sectionId);
-      if (el) {
-        const navHeight = document.getElementById('main-navbar')?.offsetHeight || 72;
-        const targetPos = el.getBoundingClientRect().top + window.pageYOffset - navHeight - 16;
-        window.scrollTo({ top: targetPos, behavior: 'smooth' });
-      }
-    }
-
-    // Smooth scroll for GSE section internal anchors with navbar offset
-    function scrollToGSESection(sectionId) {
-      const el = document.getElementById(sectionId);
-      if (el) {
-        const navHeight = document.getElementById('main-navbar')?.offsetHeight || 72;
-        const targetPos = el.getBoundingClientRect().top + window.pageYOffset - navHeight - 16;
-        window.scrollTo({ top: targetPos, behavior: 'smooth' });
-      }
-    }
-
-    // Jump smoothly to a specific Canva brochure page
-    function jumpToCanvaPage(pageId) {
-      const pageEl = document.getElementById(pageId);
-      if (pageEl) {
-        pageEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-    }
-
-    // Quick RFQ anchor scroll depending on active division
-    function scrollToCurrentRFQ() {
-      if (!document.getElementById('view-agro').classList.contains('hidden')) {
-        scrollToAgroSection('agro-rfq-section');
-      } else if (!document.getElementById('view-gse').classList.contains('hidden')) {
-        scrollToGSESection('gse-rfq-section');
-      } else {
-        openTab('agro');
-        setTimeout(() => {
-          scrollToAgroSection('agro-rfq-section');
-        }, 200);
-      }
-    }
-
-    // Prefill Agro RFQ form from Rice Variety cards
-    function prefillAgroRFQ(varietyName) {
-      const input = document.getElementById('agro-variety-input');
-      if (input) {
-        input.value = varietyName;
-      }
-      scrollToAgroSection('agro-rfq-section');
-      setTimeout(() => {
-        if (input) input.focus();
-      }, 400);
-    }
-
-    // Prefill GSE equipment input when clicking a product's inquire button
-    function prefillGSERFQ(modelName) {
-      const input = document.getElementById('gse-equipment-input');
-      if (input) {
-        input.value = modelName;
-      }
-      scrollToGSESection('gse-rfq-section');
-      setTimeout(() => {
-        if (input) input.focus();
-      }, 400);
-    }
-
-    // Send Agro RFQ directly via WhatsApp
-    function sendAgroRFQViaWhatsApp() {
-      const form = document.getElementById('form-agro-rfq');
-      const buyerName = document.getElementById('agro-buyer-name').value.trim() || 'Valued Buyer';
-      const variety = document.getElementById('agro-variety-input').value.trim() || 'Basmati / Non-Basmati Rice';
-      const quantity = document.getElementById('agro-quantity-input').value.trim() || 'Container Lot';
-      const destination = document.getElementById('agro-destination-input').value.trim() || 'FOB/CIF Port';
-      const email = document.getElementById('agro-buyer-email').value.trim() || '';
-      const phone = document.getElementById('agro-buyer-phone').value.trim() || '';
-
-      const msg = encodeURIComponent(
-        'Hello HR Enterprises (Rice Export Division),\n\n' +
-        'I would like to request an official FOB/CIF quotation:\n' +
-        '• Buyer/Company: ' + buyerName + '\n' +
-        '• Rice Variety: ' + variety + '\n' +
-        '• Quantity: ' + quantity + '\n' +
-        '• Destination: ' + destination + '\n' +
-        (email ? ('• Email: ' + email + '\n') : '') +
-        (phone ? ('• Phone: ' + phone + '\n') : '') +
-        '\nPlease share the latest price list and container specifications.'
-      );
-
-      window.open('https://wa.me/916006934322?text=' + msg, '_blank');
-    }
-
-    // Send GSE RFQ directly via WhatsApp
-    function sendGSERFQViaWhatsApp() {
-      const buyerName = document.getElementById('gse-buyer-name').value.trim() || 'Valued Client';
-      const equipment = document.getElementById('gse-equipment-input').value.trim() || 'Airport GSE Equipment';
-      const quantity = document.getElementById('gse-quantity-input').value.trim() || '1 Unit';
-      const destination = document.getElementById('gse-destination-input').value.trim() || 'Delivery Location';
-      const email = document.getElementById('gse-buyer-email').value.trim() || '';
-      const phone = document.getElementById('gse-buyer-phone').value.trim() || '';
-
-      const msg = encodeURIComponent(
-        'Hello HR Enterprises (Aero & GSE Division),\n\n' +
-        'I would like to request a technical datasheet and quotation:\n' +
-        '• Client/Organization: ' + buyerName + '\n' +
-        '• Equipment Model: ' + equipment + '\n' +
-        '• Quantity/Payload: ' + quantity + '\n' +
-        '• Delivery Airport/Port: ' + destination + '\n' +
-        (email ? ('• Email: ' + email + '\n') : '') +
-        (phone ? ('• Phone: ' + phone + '\n') : '') +
-        '\nPlease share technical drawings, IATA compliance data, and lead times.'
-      );
-
-      window.open('https://wa.me/916006934322?text=' + msg, '_blank');
+      if (drawer) drawer.classList.toggle('open');
     }
 
     // Helper: Trigger mailto link reliably across desktop and mobile browsers
@@ -2490,139 +1808,6 @@
       }
     }
 
-    // Helper: Copy RFQ text to clipboard
-    function copyInquiryToClipboard(btn) {
-      const text = decodeURIComponent(btn.getAttribute('data-inquiry') || '');
-      const prevHtml = btn.innerHTML;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function() {
-          btn.innerHTML = '✓ Copied to Clipboard!';
-          btn.style.background = '#15803d';
-          setTimeout(function() {
-            btn.innerHTML = prevHtml;
-            btn.style.background = '#334155';
-          }, 3000);
-        });
-      } else {
-        const ta = document.createElement('textarea');
-        ta.value = text;
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
-        btn.innerHTML = '✓ Copied to Clipboard!';
-        btn.style.background = '#15803d';
-        setTimeout(function() {
-          btn.innerHTML = prevHtml;
-          btn.style.background = '#334155';
-        }, 3000);
-      }
-    }
-
-    // Official RFQ Submission handler via Email & WhatsApp Dispatch
-    function handleRFQSubmit(event, division) {
-      event.preventDefault();
-      const form = event.target;
-      const isAgro = form.id === 'form-agro-rfq';
-      const statusDiv = isAgro 
-        ? document.getElementById('agro-form-status') 
-        : document.getElementById('gse-form-status');
-
-      const formData = new FormData(form);
-      const buyerName = (formData.get('buyer_name') || '').trim();
-      const buyerEmail = (formData.get('buyer_email') || '').trim();
-      const buyerPhone = (formData.get('buyer_phone') || '').trim();
-      const variety = (formData.get('variety') || '').trim();
-      const quantity = (formData.get('quantity') || '').trim();
-      const destination = (formData.get('destination') || '').trim();
-
-      const subject = 'RFQ Inquiry: ' + division + ' - ' + (buyerName || 'Valued Buyer');
-      const emailText = 
-        'OFFICIAL RFQ INQUIRY\n' +
-        'Division: ' + division + '\n' +
-        '-----------------------------------------\n' +
-        'Buyer / Company: ' + buyerName + '\n' +
-        'Email Address: ' + buyerEmail + '\n' +
-        'Phone / WhatsApp: ' + buyerPhone + '\n' +
-        'Product / Requirement: ' + variety + '\n' +
-        'Quantity / Scale: ' + quantity + '\n' +
-        'Destination / Port / Airport: ' + destination + '\n' +
-        '-----------------------------------------\n' +
-        'Sent via HR Enterprises Official Corporate Portal (hrglobalimportexport.com)';
-
-      const emailSubjectEnc = encodeURIComponent(subject);
-      const emailBodyEnc = encodeURIComponent(emailText);
-
-      // Primary: Gmail Webmail Direct Compose Link
-      const gmailUrl = 'https://mail.google.com/mail/?view=cm&fs=1' +
-        '&to=sales@hrglobalimportexport.com' +
-        '&cc=hrglobalimportexport@gmail.com' +
-        '&su=' + emailSubjectEnc +
-        '&body=' + emailBodyEnc;
-
-      // Secondary: Standard mailto link
-      const mailtoUrl = 'mailto:sales@hrglobalimportexport.com' +
-        '?cc=hrglobalimportexport@gmail.com' +
-        '&subject=' + emailSubjectEnc +
-        '&body=' + emailBodyEnc;
-
-      // WhatsApp direct pre-filled text
-      const waText = encodeURIComponent(
-        'Hi HR Enterprises, I submitted an RFQ for ' + division + ':\n\n' +
-        '*Buyer:* ' + buyerName + '\n' +
-        '*Email:* ' + buyerEmail + '\n' +
-        '*Phone:* ' + buyerPhone + '\n' +
-        '*Item:* ' + variety + '\n' +
-        '*Qty:* ' + quantity + '\n' +
-        '*Destination:* ' + destination
-      );
-      const waUrl = 'https://wa.me/916006934322?text=' + waText;
-
-      // Try opening Gmail Compose in a new browser tab
-      try {
-        const win = window.open(gmailUrl, '_blank');
-        if (!win || win.closed || typeof win.closed === 'undefined') {
-          triggerMailto(mailtoUrl);
-        }
-      } catch (e) {
-        triggerMailto(mailtoUrl);
-      }
-
-      // Display rich multi-channel action card so user is never stuck
-      if (statusDiv) {
-        statusDiv.style.display = 'block';
-        statusDiv.innerHTML = 
-          '<div style="background:#020617; border:2px solid #22c55e; border-radius:12px; padding:20px; text-align:left; color:#ffffff; box-shadow:0 10px 30px rgba(0,0,0,0.5);">' +
-            '<div style="display:flex; align-items:center; gap:10px; margin-bottom:8px;">' +
-              '<span style="font-size:24px;">✅</span>' +
-              '<div>' +
-                '<strong style="font-size:15px; color:#22c55e;">Inquiry Prepared for Official Dispatch!</strong>' +
-                '<p style="font-size:12px; color:#94a3b8; margin:2px 0 0;">Recipient: sales@hrglobalimportexport.com &amp; hrglobalimportexport@gmail.com</p>' +
-              '</div>' +
-            '</div>' +
-            '<p style="font-size:13px; color:#e2e8f0; margin:10px 0 14px; line-height:1.5;">' +
-              'Click your preferred option below to complete sending, or contact us instantly on WhatsApp:' +
-            '</p>' +
-            '<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:10px;">' +
-              '<a href="' + gmailUrl + '" target="_blank" style="background:#ea4335; color:#ffffff; padding:12px 16px; border-radius:8px; font-size:13px; font-weight:800; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:8px;">' +
-                '✉️ Send via Gmail (Web)' +
-              '</a>' +
-              '<a href="' + mailtoUrl + '" style="background:#2563eb; color:#ffffff; padding:12px 16px; border-radius:8px; font-size:13px; font-weight:800; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:8px;">' +
-                '📬 Send via Default Mail (Outlook)' +
-              '</a>' +
-              '<a href="' + waUrl + '" target="_blank" style="background:#22c55e; color:#ffffff; padding:12px 16px; border-radius:8px; font-size:13px; font-weight:800; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:8px;">' +
-                '💬 Send via WhatsApp Now' +
-              '</a>' +
-              '<button type="button" onclick="copyInquiryToClipboard(this)" data-inquiry="' + emailBodyEnc + '" style="background:#334155; color:#ffffff; padding:12px 16px; border-radius:8px; font-size:13px; font-weight:800; border:none; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; gap:8px;">' +
-                '📋 Copy Inquiry Text' +
-              '</button>' +
-            '</div>' +
-          '</div>';
-
-        statusDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      }
-    }
-
     // ================= INTERSECTION OBSERVER SCROLL ANIMATIONS =================
     function checkScrollAnimations() {
       const elements = document.querySelectorAll('.reveal-on-scroll:not(.revealed)');
@@ -2650,7 +1835,7 @@
             countersStarted = true;
             counters.forEach(counter => {
               const target = +counter.getAttribute('data-target');
-              const duration = 1800; // ms
+              const duration = 1800;
               const stepTime = 20;
               const steps = duration / stepTime;
               const increment = target / steps;
